@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="393dp"
+    android:height="360dp"
+    android:viewportWidth="393"
+    android:viewportHeight="360">
+
+  <!-- Main solid shape -->
+  <path
+      android:pathData="M91.73,182.8C55.89,178.67 0,193.73 0,193.73V-267H393V261.6C393,261.6 370.54,272.52 355.4,276.55C322.99,285.18 302.62,285.11 270.19,276.55C226.57,265.05 210,235 171.44,209.83C143.64,191.69 124.39,186.56 91.73,182.8Z"
+      android:fillColor="#181717"/>
+
+  <!-- Overlay with 20% white (instead of invalid pattern) -->
+  <path
+      android:pathData="M91.73,182.8C55.89,178.67 0,193.73 0,193.73V-267H393V261.6C393,261.6 370.54,272.52 355.4,276.55C322.99,285.18 302.62,285.11 270.19,276.55C226.57,265.05 210,235 171.44,209.83C143.64,191.69 124.39,186.56 91.73,182.8Z"
+      android:fillColor="#33FFFFFF"/>
+</vector>

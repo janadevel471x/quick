@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "112792256573",
+    "project_id": "quick-755dc",
+    "storage_bucket": "quick-755dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:112792256573:android:a8ad85ab7f72ef3068ea54",
+        "android_client_info": {
+          "package_name": "com.example.quick"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuugIJAPBsD34f2BeV_PgdKvPd9oufzng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
